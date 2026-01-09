@@ -1,0 +1,8 @@
+{
+  "name": "ZenHealth - 个人健康管理系统",
+  "description": "一个全面、智能的个人健康管理平台，集成实时体征监测、饮食运动记录、数据可视化及 AI 健康咨询功能。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
